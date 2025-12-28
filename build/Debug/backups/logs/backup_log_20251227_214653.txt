@@ -1,0 +1,10 @@
+Backup Incremental - 20251227_214653
+Origem: documents
+Destino: backups
+Arquivos copiados: 3
+Compactado: Sim
+
+Arquivos modificados:
+  documents\doc1.txt
+  documents\doc2.txt
+  documents\doc3.txt
