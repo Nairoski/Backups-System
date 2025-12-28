@@ -1,3 +1,0 @@
-documents\doc1.txt|1766882434|13
-documents\doc2.txt|1766882311|7
-documents\doc3.txt|1766882323|7
